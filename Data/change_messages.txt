@@ -10,7 +10,7 @@ fr "Power Potion"
 it "Power Potion"
 nl "Power Potion"
 es "Power Potion"
-pl "NapÃ³j mocy"
+pl "Napój mocy"
 ru "Power Potion"
 
 

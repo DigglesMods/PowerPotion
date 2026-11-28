@@ -1,5 +1,5 @@
-{
-	"version" : "1.4",
+ï»¿{
+	"version" : "1.4.1",
 	"author" : "Chris1231 (idea: Heidenpast)",
 	
 	"name" :  {
@@ -8,7 +8,7 @@
 	},
 	"description" : {
 		"en" : "Add PowerPotion as new item to the game.",
-		"de" : "Neues Item Powertrank wird dem Spiel hinzugefügt."
+		"de" : "Neues Item Powertrank wird dem Spiel hinzugefÃ¼gt."
 	},
 	
 	"links" : {
@@ -20,7 +20,7 @@
 		{
 			"content" :  {
 				"en" : "This mod is changing the techtree and is not compatible with savegames with another techtree. After installing this mod, please start a new game.",
-				"de" : "Diese Mod ändert den Technologiebaum und ist nicht kompatibel mit Spielständen mit einem anderen Technologiebaum. Bitte starten Sie ein neues Spiel nach der Installation dieser Mod."
+				"de" : "Diese Mod Ã¤ndert den Technologiebaum und ist nicht kompatibel mit SpielstÃ¤nden mit einem anderen Technologiebaum. Bitte starten Sie ein neues Spiel nach der Installation dieser Mod."
 			}
 		}
 	],

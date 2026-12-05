@@ -3,6 +3,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/).
 
+## [Unreleased]
+### Compatibility
+- Needs DigglesModManager 1.2.1 or later. The config.json declares it (`modManagerVersion`), DigglesModManager 1.5 or later checks it.
+
 ## [v1.4.1] - 2026-11-28
 ### Fixes
 - The Polish name "Napój mocy" was shown as "NapÃ³j mocy" in the game (wrong encoding of the messages file).
